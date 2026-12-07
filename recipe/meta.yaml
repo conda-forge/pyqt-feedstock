@@ -1,6 +1,6 @@
 {% set version = "5.15.11" %}
 {% set sip_version = "6.10.0" %}
-{% set pyqt5_sip_version = "12.19.0" %}
+{% set pyqt5_sip_version = "12.20.1" %}
 {% set webengine_version = "5.15.7" %}
 {% set charts_version = "5.15.7" %}
 {% set pyqt_builder_version = "<1.16.0" %}
@@ -26,7 +26,7 @@ source:
       - remove-deleted-xkb-keys.patch
 
   - url: https://files.pythonhosted.org/packages/source/P/PyQt5-sip/pyqt5_sip-{{ pyqt5_sip_version }}.tar.gz
-    sha256: 71cacf1879da2cd3e50cb239e21673cfe02d358af70ab6768817c960428868c3
+    sha256: b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb
     folder: pyqt_sip
 
   - url: https://files.pythonhosted.org/packages/source/P/PyQtWebEngine/PyQtWebEngine-{{ webengine_version }}.tar.gz
