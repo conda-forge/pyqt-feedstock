@@ -1,5 +1,4 @@
 {% set version = "5.15.11" %}
-{% set sip_version = "6.17.3" %}
 {% set pyqt5_sip_version = "12.20.1" %}
 {% set webengine_version = "5.15.7" %}
 {% set charts_version = "5.15.7" %}
@@ -81,13 +80,13 @@ outputs:
         - python                                   # [build_platform != target_platform]
         - cross-python_{{ target_platform }}       # [build_platform != target_platform]
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform != target_platform]
-        - sip {{ sip_version }}                    # [build_platform != target_platform]
+        - sip                                      # [build_platform != target_platform]
         - make
       host:
         - python
         - pip
         - setuptools
-        - sip {{ sip_version }}
+        - sip
         - toml
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform == target_platform]
         - packaging
@@ -155,13 +154,13 @@ outputs:
         - python                                   # [build_platform != target_platform]
         - cross-python_{{ target_platform }}       # [build_platform != target_platform]
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform != target_platform]
-        - sip {{ sip_version }}                    # [build_platform != target_platform]
+        - sip                                      # [build_platform != target_platform]
         - make
       host:
         - python
         - pip
         - setuptools
-        - sip {{ sip_version }}
+        - sip
         - toml
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform == target_platform]
         - packaging
@@ -209,13 +208,13 @@ outputs:
         - python                                   # [build_platform != target_platform]
         - cross-python_{{ target_platform }}       # [build_platform != target_platform]
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform != target_platform]
-        - sip {{ sip_version }}                    # [build_platform != target_platform]
+        - sip                                      # [build_platform != target_platform]
         - make
       host:
         - python
         - pip
         - setuptools
-        - sip {{ sip_version }}
+        - sip
         - toml
         - pyqt-builder {{ pyqt_builder_version }}  # [build_platform == target_platform]
         - packaging
