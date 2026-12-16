@@ -1,5 +1,5 @@
 {% set version = "5.15.11" %}
-{% set sip_version = "6.10.0" %}
+{% set sip_version = "6.17.3" %}
 {% set pyqt5_sip_version = "12.20.1" %}
 {% set webengine_version = "5.15.7" %}
 {% set charts_version = "5.15.7" %}
