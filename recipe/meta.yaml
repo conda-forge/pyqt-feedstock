@@ -1,4 +1,4 @@
-{% set version = "6.12.0" %}
+{% set version = "6.12.2" %}
 {% set qt_version = "6.12.0" %}
 # PyQt6 uses Qt's private QMetaObjectBuilder API (and a bundled copy of its layout),
 # which is not ABI stable across Qt patch releases (see #201), so qt6-main is pinned
@@ -18,7 +18,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/P/PyQt{{ version[0] }}/pyqt{{ version[0] }}-{{ version }}.tar.gz
-    sha256: d3e021b716bae880224422f9d1b894d2d53de7e60e60dbc43f860723f9cc300b
+    sha256: 204397b3bdb604f675f196701136891aad757484945b76a69d6545819d07c903
     folder: pyqt
     patches:
       # PyQt6 bundles its own copy of Qt's private QMetaMethodBuilder layout, which
