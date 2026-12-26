@@ -18,7 +18,7 @@ package:
   version: {{ version }}
 
 source:
-  - url: https://pypi.org/packages/source/P/PyQt{{ version[0] }}/PyQt{{ version[0] }}-{{ version }}.tar.gz
+  - url: https://pypi.org/packages/source/P/PyQt{{ version[0] }}/pyqt{{ version[0] }}-{{ version }}.tar.gz
     sha256: e91b0e96f8efbf93b1f6ea18b354e453aab2b969d975da35440f3a79a11b46f8
     folder: pyqt
     patches:
@@ -28,11 +28,11 @@ source:
     sha256: c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee
     folder: pyqt_sip
 
-  - url: https://pypi.org/packages/source/P/PyQtWebEngine/PyQtWebEngine-{{ webengine_version }}.tar.gz
+  - url: https://pypi.org/packages/source/P/PyQtWebEngine/pyqtwebengine-{{ webengine_version }}.tar.gz
     sha256: 8081b877edd7272ab037c36062b6ffa1f0f0c2c71e1877be5cdc513ebabc4f6b
     folder: pyqt_webengine
 
-  - url: https://pypi.org/packages/source/P/PyQtChart/PyQtChart-{{ charts_version }}.tar.gz
+  - url: https://pypi.org/packages/source/P/PyQtChart/pyqtchart-{{ charts_version }}.tar.gz
     sha256: 921f0facf94e85af1193757b968a537e69c3ce91197355674817eb27ec7a066d
     folder: pyqt_charts
 
