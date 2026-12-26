@@ -1,7 +1,7 @@
-{% set version = "5.15.11" %}
-{% set pyqt5_sip_version = "12.20.1" %}
-{% set webengine_version = "5.15.7" %}
-{% set charts_version = "5.15.7" %}
+{% set version = "5.15.12" %}
+{% set pyqt5_sip_version = "12.20.2" %}
+{% set webengine_version = "5.15.8" %}
+{% set charts_version = "5.15.8" %}
 {% set pyqt_builder_version = "<1.16.0" %}
 
 {% set pyqt5_sip_script = "build-pyqt-sip.sh" %}  # [not win]
@@ -19,21 +19,21 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/P/PyQt{{ version[0] }}/PyQt{{ version[0] }}-{{ version }}.tar.gz
-    sha256: fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52
+    sha256: e91b0e96f8efbf93b1f6ea18b354e453aab2b969d975da35440f3a79a11b46f8
     folder: pyqt
     patches:
       - remove-deleted-xkb-keys.patch
 
   - url: https://pypi.org/packages/source/P/PyQt5-sip/pyqt5_sip-{{ pyqt5_sip_version }}.tar.gz
-    sha256: b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb
+    sha256: c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee
     folder: pyqt_sip
 
   - url: https://pypi.org/packages/source/P/PyQtWebEngine/PyQtWebEngine-{{ webengine_version }}.tar.gz
-    sha256: f121ac6e4a2f96ac289619bcfc37f64e68362f24a346553f5d6c42efa4228a4d
+    sha256: 8081b877edd7272ab037c36062b6ffa1f0f0c2c71e1877be5cdc513ebabc4f6b
     folder: pyqt_webengine
 
   - url: https://pypi.org/packages/source/P/PyQtChart/PyQtChart-{{ charts_version }}.tar.gz
-    sha256: bc9f1d26c725e820b0fff8db6e906e8b286128a14b3a98c59a0cd0c3d9924095
+    sha256: 921f0facf94e85af1193757b968a537e69c3ce91197355674817eb27ec7a066d
     folder: pyqt_charts
 
 build:
