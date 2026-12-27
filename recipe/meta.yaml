@@ -23,6 +23,7 @@ source:
     folder: pyqt
     patches:
       - remove-deleted-xkb-keys.patch
+      - fix-qcoreapplication-nargc-use-after-free.patch
 
   - url: https://pypi.org/packages/source/P/PyQt5-sip/pyqt5_sip-{{ pyqt5_sip_version }}.tar.gz
     sha256: c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee
