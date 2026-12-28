@@ -1,0 +1,42 @@
+diff --git a/sip/QtCore/qcoreapplication.sip b/sip/QtCore/qcoreapplication.sip
+index 60ce2b8..0ef8d3b 100644
+--- a/sip/QtCore/qcoreapplication.sip
++++ b/sip/QtCore/qcoreapplication.sip
+@@ -44,7 +44,8 @@ public:
+         else
+         {
+             // Create it now the arguments are right.
+-            int nargc = argc;
++            static int nargc;
++            nargc = argc;
+         
+             Py_BEGIN_ALLOW_THREADS
+             sipCpp = new sipQCoreApplication(nargc, argv);
+diff --git a/sip/QtGui/qguiapplication.sip b/sip/QtGui/qguiapplication.sip
+index 379ca40..845c9b5 100644
+--- a/sip/QtGui/qguiapplication.sip
++++ b/sip/QtGui/qguiapplication.sip
+@@ -159,7 +159,8 @@ public:
+         else
+         {
+             // Create it now the arguments are right.
+-            int nargc = argc;
++            static int nargc;
++            nargc = argc;
+         
+             Py_BEGIN_ALLOW_THREADS
+             sipCpp = new sipQGuiApplication(nargc, argv, QCoreApplication::ApplicationFlags);
+diff --git a/sip/QtWidgets/qapplication.sip b/sip/QtWidgets/qapplication.sip
+index 5c5b3d4..7fc3789 100644
+--- a/sip/QtWidgets/qapplication.sip
++++ b/sip/QtWidgets/qapplication.sip
+@@ -214,7 +214,8 @@ public:
+         else
+         {
+             // Create it now the arguments are right.
+-            int nargc = argc;
++            static int nargc;
++            nargc = argc;
+         
+             Py_BEGIN_ALLOW_THREADS
+             sipCpp = new sipQApplication(nargc, argv, QCoreApplication::ApplicationFlags);
